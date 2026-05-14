@@ -1,0 +1,801 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Maestranza Marín — Soldadura · Carpintería · Electricidad</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:ital,opsz,wght@1,9..144,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="shell" data-screen-label="Oficio Landing">
+
+    <!-- NAV -->
+    <nav class="nav" aria-label="Principal">
+      <a href="#" class="brand" aria-label="Maestranza Marín inicio">
+        <img src="assets/logo.png" alt="Maestranza Marín" class="brand-logo">
+      </a>
+      <div class="nav-links">
+        <a href="#" class="active">Servicios</a>
+        <a href="#trabajos">Trabajos</a>
+        <a href="#cobertura">Cobertura  </a>
+        <a href="#contacto">Contacto</a>
+      </div>
+      <div class="nav-right">
+        <a href="#" class="signin">+56 9  7527 9559</a>
+        <button class="heart" id="heart" aria-pressed="false" aria-label="Favoritos">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.5-9.1C1 8.7 2.9 5 6.4 5c2 0 3.5 1.1 4.6 2.6C12.1 6.1 13.6 5 15.6 5 19.1 5 21 8.7 19.5 11.9 17.5 16.4 12 21 12 21z"/></svg>
+          <span class="count" id="heartCount">128</span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero">
+
+      <!-- Forma ambiental que morphea lentamente en el fondo del hero -->
+      <div class="hero-ambient" aria-hidden="true">
+        <svg viewBox="0 0 200 200">
+          <path id="ambient-path"
+            d="M100,30 C130,30 155,55 155,85 C155,115 130,145 100,145 C70,145 45,115 45,85 C45,55 70,30 100,30 Z"
+            fill="#FF6B47"/>
+        </svg>
+      </div>
+
+      <div class="hero-left">
+        <div class="eyebrow">
+          <span class="dot"></span>
+          <span>Maestranza Marín · Santiago</span>
+          <em>— oficio desde 2008</em>
+        </div>
+
+        <h1 class="headline">
+          <span>Eficiencia.</span>
+          <span>Solidez.</span>
+          <span>Confianza.</span>
+        </h1>
+
+        <p class="sub">
+          Óscar Marín, maestro en tres oficios. Soldadura estructural,
+          carpintería fina e instalaciones eléctricas certificadas SEC —
+          trabajo limpio, plazo cumplido, garantía de eficiencia y confianza.
+        </p>
+
+      
+
+    
+
+        <!-- Línea decorativa DrawSVG (se dibuja al cargar) -->
+        <svg class="hero-flourish" viewBox="0 0 500 18" aria-hidden="true" focusable="false">
+          <path id="hero-line"
+            d="M0,9 C60,3 130,15 220,8 C310,1 390,16 500,9"
+            fill="none" stroke="#FF6B47" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+
+      </div>
+
+      <div class="hero-right">
+        <div class="strip" id="strip" role="list">
+
+          <article class="card" data-craft="soldadura" role="listitem" tabindex="0">
+            <div class="photo" style="background-image:url('assets/soldadura.png')"></div>
+            <div class="meta">
+              <div class="craft-label">
+                <span>Soldadura</span>
+              </div>
+              <div class="reveal">
+                <p>Arco, MIG y TIG. Rejas, escaleras, pérgolas y mobiliario a medida. Materiales certificados, terminaciones de taller.</p>
+                <button onclick="location.href='#contacto'" class="ver-mentor" type="button">
+                  Pedir presupuesto
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card default-active is-active" data-craft="carpinteria" role="listitem" tabindex="0">
+            <div class="photo" style="background-image:url('assets/carpinteria.png')"></div>
+            <div class="meta">
+              <div class="craft-label">
+                <span>Carpintería</span>
+              </div>
+              <div class="reveal">
+                <p>Muebles a medida, cocinas, vestidores y revestimientos. Maderas nativas y placas finas — ensambles tradicionales, sin atajos.</p>
+                <button  onclick="location.href='#trabajos'" class="ver-mentor" type="button">
+                  Ver trabajos
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-craft="electricidad" role="listitem" tabindex="0">
+            <div class="photo" style="background-image:url('assets/electricidad.png')"></div>
+            <div class="meta">
+              <div class="craft-label">
+                <span>Electricidad</span>
+              </div>
+              <div class="reveal">
+                <p>Tableros, ampliaciones y normalización SEC TE1. Instalaciones residenciales y pequeño comercio, con planos y boleta.</p>
+                <button onclick="location.href='#contacto'" class="ver-mentor" type="button">
+                  Pedir presupuesto
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- TRABAJOS REALIZADOS -->
+    <section id="trabajos" class="works" aria-label="Trabajos realizados" data-screen-label="Trabajos">
+      <div class="works-head">
+        <div>
+          <span class="tag"><span class="dot"></span>Trabajos realizados</span>
+          <h2>Del taller <em>a la casa</em> — obras entregadas.</h2>
+        </div>
+        <div class="meta">
+          <strong>+340 proyectos</strong> ejecutados entre 2008 y 2026,
+          en Santiago y la zona central.
+          <div class="ctrl"><b>↔</b> Hover para pausar</div>
+        </div>
+      </div>
+
+      <div class="track-wrap">
+        <div class="track" id="track">
+          <!-- Set A -->
+          <article class="work tall">
+            <div class="img" style="background-image:url('assets/trabajo-gabinete.jpg');background-color:#fff"></div>
+            <div class="yr">2025</div>
+            <div class="label">
+              <div class="name">Gabinete alto</div>
+              <span class="chip" data-c="wood"><span class="swatch"></span>Carpintería</span>
+            </div>
+          </article>
+
+          <article class="work wide">
+            <div class="img" style="background-image:url('assets/trabajo-cocina.jpg')"></div>
+            <div class="yr">2024</div>
+            <div class="label">
+              <div class="name">Cocina integral en roble</div>
+              <span class="chip" data-c="wood"><span class="swatch"></span>Carpintería</span>
+            </div>
+          </article>
+
+          <article class="work wide">
+            <div class="img" style="background-image:url('assets/trabajo-techo-acero.jpg')"></div>
+            <div class="yr">2025</div>
+            <div class="label">
+              <div class="name">Estructura de techo en acero</div>
+              <span class="chip" data-c="amber"><span class="swatch"></span>Soldadura</span>
+            </div>
+          </article>
+
+          <article class="work tall">
+            <div class="img" style="background-image:url('assets/trabajo-mesa-taller.jpg')"></div>
+            <div class="yr">2024</div>
+            <div class="label">
+              <div class="name">Mesa de trabajo metálica</div>
+              <span class="chip" data-c="amber"><span class="swatch"></span>Soldadura</span>
+            </div>
+          </article>
+
+          <!-- Set B — duplicate for seamless loop -->
+          <article class="work tall" aria-hidden="true">
+            <div class="img" style="background-image:url('assets/trabajo-gabinete.jpg');background-color:#fff"></div>
+            <div class="yr">2025</div>
+            <div class="label">
+              <div class="name">Gabinete alto</div>
+              <span class="chip" data-c="wood"><span class="swatch"></span>Carpintería</span>
+            </div>
+          </article>
+
+          <article class="work wide" aria-hidden="true">
+            <div class="img" style="background-image:url('assets/trabajo-cocina.jpg')"></div>
+            <div class="yr">2024</div>
+            <div class="label">
+              <div class="name">Cocina integral en roble</div>
+              <span class="chip" data-c="wood"><span class="swatch"></span>Carpintería</span>
+            </div>
+          </article>
+
+          <article class="work wide" aria-hidden="true">
+            <div class="img" style="background-image:url('assets/trabajo-techo-acero.jpg')"></div>
+            <div class="yr">2025</div>
+            <div class="label">
+              <div class="name">Estructura de techo en acero</div>
+              <span class="chip" data-c="amber"><span class="swatch"></span>Soldadura</span>
+            </div>
+          </article>
+
+          <article class="work tall" aria-hidden="true">
+            <div class="img" style="background-image:url('assets/trabajo-mesa-taller.jpg')"></div>
+            <div class="yr">2024</div>
+            <div class="label">
+              <div class="name">Mesa de trabajo metálica</div>
+              <span class="chip" data-c="amber"><span class="swatch"></span>Soldadura</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- POR QUÉ ELEGIRNOS -->
+    <section class="why" aria-label="Por qué elegirnos" data-screen-label="Por qué elegirnos">
+      <div class="why-head">
+        <div>
+          <span class="tag"><span class="dot"></span>Por qué elegirnos</span>
+          <h2>Un solo maestro, <em>tres oficios</em> y la palabra empeñada.</h2>
+        </div>
+        <p class="pitch">
+          En Maestranza Marín cada trabajo lo recibe, ejecuta y entrega
+          <strong>Óscar en persona</strong>. Sin subcontratos, sin sorpresas
+          en la cuenta final. Llegamos con presupuesto firmado, plazo escrito
+          y la confianza de quien lleva <strong>18 años con las manos en el oficio</strong>.
+        </p>
+      </div>
+
+      <div class="trust">
+        <div class="t">
+          <div class="n">18</div>
+          <div class="l">Años de experiencia en obra residencial y comercial.</div>
+        </div>
+        <div class="t">
+          <div class="n">+34</div>
+          <div class="l">Trabajos entregados — referencias verificables a pedido.</div>
+        </div>
+        <div class="t">
+          <div class="n">365&nbsp;dias</div>
+          <div class="l">disponibilidad 24/7 para cotizaciones.</div>
+        </div>
+      </div>
+
+      <!-- SVG de oficio: morphea entre chispa → madera → rayo al hacer scroll -->
+      <div class="craft-svg-wrap" aria-hidden="true">
+        <svg class="craft-svg" id="craft-svg" viewBox="0 0 200 200">
+          <!-- Forma inicial: chispa de soldadura (16 puntos) -->
+          <path id="craft-morph-path"
+            d="M100,10 L107,72 L150,28 L124,88 L180,84 L138,112 L164,158 L108,136 L100,192 L92,136 L36,158 L62,112 L20,84 L76,88 L50,28 L93,72 Z"
+            fill="var(--amber)"/>
+        </svg>
+        <span class="craft-label-tip" id="craft-tip">Soldadura</span>
+      </div>
+
+      <div class="services">
+        <div class="svc" data-c="amber">
+          <div class="head">
+            <h3>Soldadura</h3>
+            <span class="num">N°01</span>
+          </div>
+          <p class="lead">Trabajos en arco eléctrico y MIG para hogar, taller y comercio.</p>
+          <ul>
+            <li>Rejas, portones y barandas a medida</li>
+            <li>Estructuras para techo y cobertizos</li>
+            <li>Escaleras y pasamanos metálicos</li>
+            <li>Mesas, repisas y mobiliario industrial</li>
+            <li>Reparación y refuerzo de piezas existentes</li>
+          </ul>
+        </div>
+
+        <div class="svc" data-c="wood">
+          <div class="head">
+            <h3>Carpintería</h3>
+            <span class="num">N°02</span>
+          </div>
+          <p class="lead">Muebles y revestimientos en madera maciza y placas finas.</p>
+          <ul>
+            <li>Closets, vestidores y muebles de baño</li>
+            <li>Repisas, estantes y libreros a medida</li>
+            <li>Mesas, escritorios y mesones de cocina</li>
+            <li>Puertas, marcos y revestimientos murales</li>
+            <li>Restauración de muebles antiguos</li>
+          </ul>
+        </div>
+
+        <div class="svc" data-c="teal">
+          <div class="head">
+            <h3>Electricidad</h3>
+            <span class="num">N°03</span>
+          </div>
+          <p class="lead">Instalaciones residenciales bajo normativa SEC, con boleta.</p>
+          <ul>
+            <li>Cambio y ampliación de tableros</li>
+            <li>Instalación de enchufes y puntos de luz</li>
+            <li>Cableado de cocinas, calefonts y aires</li>
+            <li>Iluminación interior y exterior LED</li>
+            <li>Diagnóstico y reparación de cortocircuitos</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- COBERTURA -->
+    <section id="cobertura" class="coverage" aria-label="Cobertura">
+      <div class="coverage-inner">
+
+        <!-- IZQUIERDA: texto -->
+        <div class="coverage-left">
+          <span class="tag"><span class="dot"></span>Cobertura</span>
+          <h2>Dónde <em>trabajamos</em></h2>
+          <p class="coverage-sub">
+            Atendemos directamente en 6 comunas de Santiago.
+            Para el resto de la ciudad, consulta disponibilidad antes de agendar.
+          </p>
+
+          <div class="coverage-legend">
+            <div class="legend-item">
+              <span class="legend-swatch" style="background:var(--coral)"></span>
+              <span>Atención directa</span>
+            </div>
+            <div class="legend-item">
+              <span class="legend-swatch" style="background:#C2BDB0"></span>
+              <span>Consultar disponibilidad</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- DERECHA: mapa -->
+        <div class="coverage-right">
+        <div class="coverage-map-wrap">
+          <svg id="santiago-map" viewBox="0 0 520 560" aria-label="Mapa comunas Santiago">
+            <g class="comunas">
+              <path data-id="san-joaquin" class="c-cons" d="M220.9,448.6L228.7,474.2L212.4,477.9L209.0,450.9L220.9,448.6Z"/>
+              <path data-id="san-miguel" class="c-cons" d="M212.4,477.9L190.1,472.6L200.5,450.8L209.0,450.9L212.4,477.9Z"/>
+              <path data-id="san-ramon" class="c-cons" d="M211.4,477.8L216.0,503.1L200.7,501.2L211.4,477.8Z"/>
+              <path data-id="independencia" class="c-cons" d="M198.5,400.9L203.7,412.8L202.7,422.1L183.2,403.4L198.5,400.9Z"/>
+              <path data-id="la-cisterna" class="c-cons" d="M202.0,496.5L180.8,490.9L190.1,472.6L207.2,477.0L202.0,496.5Z"/>
+              <path data-id="penalolen" class="c-cons" d="M273.4,473.9L242.4,472.3L253.8,439.4L308.7,441.2L340.2,459.5L273.4,473.9Z"/>
+              <path data-id="providencia" class="c-cons" d="M245.7,421.6L240.6,432.2L215.7,433.5L226.6,407.3L245.7,421.6Z"/>
+              <path data-id="la-reina" class="c-cons" d="M275.2,420.1L297.4,426.0L308.7,441.2L253.7,439.4L246.0,421.9L275.2,420.1Z"/>
+              <path data-id="santiago" class="c-avail" d="M202.7,422.1L220.2,446.5L183.9,451.9L177.1,426.9L202.7,422.1Z"/>
+              <path data-id="huechuraba" class="c-avail" d="M178.5,379.7L192.5,355.2L247.2,369.9L229.2,404.7L178.5,379.7Z"/>
+              <path data-id="cerrillos" class="c-cons" d="M163.7,454.2L180.9,452.1L167.3,485.9L145.8,472.3L163.7,454.2Z"/>
+              <path data-id="cerro-navia" class="c-cons" d="M159.2,410.0L157.2,426.5L118.8,412.4L133.3,409.4L159.2,410.0Z"/>
+              <path data-id="vitacura" class="c-cons" d="M249.2,370.6L289.0,383.9L226.6,407.3L235.3,377.5L249.2,370.6Z"/>
+              <path data-id="conchali" class="c-avail" d="M195.3,401.0L183.2,403.4L171.4,379.7L199.4,386.4L195.3,401.0Z"/>
+              <path data-id="el-bosque" class="c-cons" d="M195.3,520.6L171.1,512.7L181.0,491.0L201.8,497.2L195.3,520.6Z"/>
+              <path data-id="estacion-central" class="c-cons" d="M184.8,431.1L189.6,450.7L149.8,446.3L151.5,436.8L184.8,431.1Z"/>
+              <path data-id="la-florida" class="c-cons" d="M339.3,460.7L308.7,493.6L228.7,511.2L227.2,471.2L339.3,460.7Z"/>
+              <path data-id="la-granja" class="c-cons" d="M212.4,477.9L228.7,474.2L228.1,501.6L216.2,504.3L212.4,477.9Z"/>
+              <path data-id="la-pintana" class="c-cons" d="M215.1,503.2L228.1,501.6L232.1,531.5L217.5,548.0L190.5,534.9L200.6,501.2L215.1,503.2Z"/>
+              <path data-id="las-condes" class="c-cons" d="M279.5,390.0L315.8,380.8L344.7,426.4L339.5,457.2L295.1,424.7L230.9,411.4L279.5,390.0Z"/>
+              <path data-id="lo-barnechea" class="c-cons" d="M482.2,287.0L508.0,373.5L465.0,424.5L395.9,460.4L342.5,453.5L342.8,419.9L315.4,380.4L274.2,382.3L238.5,360.9L233.0,344.0L263.0,299.5L317.5,285.3L346.4,227.9L381.7,212.1L405.0,206.2L447.1,228.7L450.3,260.9L482.2,287.0Z"/>
+              <path data-id="lo-espejo" class="c-cons" d="M175.4,467.4L190.1,472.6L180.8,490.9L167.3,485.9L175.4,467.4Z"/>
+              <path data-id="lo-prado" class="c-cons" d="M168.0,438.2L146.6,435.8L145.3,424.8L167.1,425.9L168.0,438.2Z"/>
+              <path data-id="macul" class="c-cons" d="M250.9,446.7L242.4,472.3L227.2,471.2L221.1,449.7L250.9,446.7Z"/>
+              <path data-id="maipu" class="c-cons" d="M129.8,439.6L157.3,448.7L145.8,472.3L159.7,474.8L128.2,512.1L102.2,484.0L73.8,490.1L23.6,469.5L46.2,451.9L129.8,439.6Z"/>
+              <path data-id="nunoa" class="c-cons" d="M250.9,446.7L221.1,449.7L215.7,433.5L247.4,423.2L250.9,446.7Z"/>
+              <path data-id="pedro-aguirre-cerda" class="c-cons" d="M190.1,472.6L174.5,467.4L180.9,451.7L200.5,450.8L190.1,472.6Z"/>
+              <path data-id="pudahuel" class="c-cons" d="M113.9,376.0L135.2,391.0L118.8,412.4L145.4,420.7L151.4,445.3L103.1,440.7L29.1,458.3L12.0,446.3L14.8,389.6L82.1,392.0L113.9,376.0Z"/>
+              <path data-id="quilicura" class="c-avail" d="M174.4,390.5L139.5,394.3L108.7,361.8L172.8,350.6L174.4,390.5Z"/>
+              <path data-id="quinta-normal" class="c-cons" d="M168.2,406.4L190.1,418.5L176.5,432.3L157.7,425.0L168.2,406.4Z"/>
+              <path data-id="recoleta" class="c-avail" d="M202.7,422.1L198.5,401.3L199.4,386.4L229.2,404.7L202.7,422.1Z"/>
+              <path data-id="renca" class="c-avail" d="M174.1,389.9L190.1,418.5L118.7,410.3L135.2,391.0L174.1,389.9Z"/>
+            </g>
+          </svg>
+
+          <div class="map-tooltip" id="mapTooltip" aria-hidden="true">
+            <strong class="tt-name"></strong>
+            <span class="tt-status"></span>
+          </div>
+        </div>
+        </div><!-- coverage-right -->
+
+      </div><!-- coverage-inner -->
+    </section>
+
+    <!-- CONTÁCTANOS -->
+    <section id="contacto" class="contact" aria-label="Contacto" data-screen-label="Contacto">
+      <div class="contact-inner">
+        <div>
+          <span class="tag"><span class="dot"></span>Contáctanos</span>
+          <h2>Cuéntame<br>del <em>trabajo</em>.</h2>
+          <p class="copy">
+            Mándame una foto del lugar o una descripción rápida por WhatsApp.
+            Respondo personalmente entre lunes y sábado, y te paso un
+            presupuesto claro en menos de 24 horas.
+          </p>
+
+          <div class="alt-contacts">
+            <a href="tel:+56975279559">
+              <span class="l">Teléfono</span>
+              <span class="v">+56 9 7527 9559</span>
+            </a>
+            <a href="/cdn-cgi/l/email-protection#0f6c60617b6e6c7b604f626e6a7c7b7d6e61756e626e7d6661216c63">
+              <span class="l">Correo</span>
+              <span class="v"><span class="__cf_email__" data-cfemail="6e0d01001a0f0d1a012e030f0b1d1a1c0f00140f030f1c0700400d02">oscar.r.m2222@gmail.com </span></span>
+            </a>
+          </div>
+        </div>
+
+        <aside class="wsp-card">
+          <div class="wsp-eyebrow">
+            <span class="live"></span>
+            <span>En línea ahora</span>
+          </div>
+          <div class="wsp-name">Oscar Marín</div>
+          <div class="wsp-sub">Maestro a cargo — responde el mismo día</div>
+
+          <a class="wsp-btn" href="https://wa.me/56975279559?text=Hola%20%C3%93scar%2C%20quiero%20cotizar%20un%20trabajo." target="_blank" rel="noopener">
+            <span class="wb-left">
+              <span class="wb-icon" aria-hidden="true">
+                <svg viewBox="0 0 32 32"><path d="M16.001 3C9.373 3 4 8.373 4 15c0 2.385.696 4.61 1.894 6.49L4 29l7.711-1.86A11.94 11.94 0 0 0 16.001 27C22.628 27 28 21.627 28 15S22.628 3 16.001 3zm0 21.6c-1.86 0-3.624-.488-5.144-1.341l-.367-.214-4.572 1.104 1.119-4.448-.236-.378A9.534 9.534 0 0 1 6.4 15c0-5.293 4.31-9.6 9.601-9.6 5.291 0 9.6 4.307 9.6 9.6s-4.309 9.6-9.6 9.6zm5.293-7.18c-.292-.146-1.728-.853-1.996-.951-.268-.097-.463-.146-.658.146s-.756.951-.926 1.147c-.171.195-.341.219-.633.073-.292-.146-1.232-.454-2.347-1.448-.867-.774-1.453-1.73-1.623-2.022-.171-.292-.018-.45.128-.595.131-.131.292-.341.438-.512.146-.171.195-.292.292-.487.098-.195.049-.366-.024-.512-.073-.146-.658-1.587-.902-2.176-.237-.571-.479-.494-.658-.504l-.561-.01c-.195 0-.512.073-.78.366-.268.292-1.024 1-1.024 2.44s1.049 2.83 1.195 3.025c.146.195 2.064 3.153 5.001 4.418.699.302 1.244.482 1.668.617.701.223 1.339.191 1.843.116.562-.084 1.728-.706 1.972-1.388.244-.683.244-1.268.171-1.388-.073-.122-.268-.195-.561-.341z"/></svg>
+              </span>
+              <span class="wb-label">
+                <span class="top">WhatsApp directo</span>
+                <span class="num">+56 9 7527 9559</span>
+              </span>
+            </span>
+            <span class="wb-arrow" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </span>
+          </a>
+
+          <div class="wsp-foot">
+            <span><span class="dot"></span>Lun a Sáb · 08:00 — 20:00</span>
+            <span class="hours">Respuesta &lt; 24h</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+
+
+    <footer class="foot">
+      <div class="l">© 2026 Maestranza Marín — Santiago, Chile</div>
+      <div class="c">trabajo con las manos</div>
+      <div class="r">
+        <a href="#">WhatsApp</a>
+        <a href="#">Instagram</a>
+        <a href="#">Contacto</a>
+      </div>
+    </footer>
+  </div>
+
+<!-- GSAP + plugins (node_modules) -->
+<script src="node_modules/gsap/dist/gsap.min.js"></script>
+<script src="node_modules/gsap/dist/ScrollTrigger.min.js"></script>
+<script src="node_modules/gsap/dist/SplitText.min.js"></script>
+<script src="node_modules/gsap/dist/DrawSVGPlugin.min.js"></script>
+<script src="node_modules/gsap/dist/MorphSVGPlugin.min.js"></script>
+
+<script>
+// ── Registro de plugins ──────────────────────────────────────────────────────
+gsap.registerPlugin(ScrollTrigger, SplitText, DrawSVGPlugin, MorphSVGPlugin);
+
+// ── OPCIÓN A — PAGE LOAD SEQUENCE ───────────────────────────────────────────
+
+// Estados iniciales (ocultar antes de que el DOM pinte)
+gsap.set('.nav',              { autoAlpha: 0, y: -28 });
+gsap.set('.eyebrow',          { autoAlpha: 0, y: 24 });
+// SplitText: dividir cada span del h1 en caracteres individuales
+const splitHL = new SplitText('.headline span', { type: 'chars' });
+const hlChars = splitHL.chars;
+gsap.set(hlChars, { autoAlpha: 0, y: 80, skewY: 6 });
+gsap.set('.sub',              { autoAlpha: 0, y: 28 });
+gsap.set('.hero-meta',        { autoAlpha: 0, y: 18 });
+gsap.set('.hero-right .card', { autoAlpha: 0, y: 55 });
+
+// Timeline de entrada
+const loadTL = gsap.timeline({ defaults: { ease: 'power4.out' } });
+
+loadTL
+  .to('.nav', { autoAlpha: 1, y: 0, duration: 0.75 })
+  .to('.eyebrow', { autoAlpha: 1, y: 0, duration: 0.65 }, '-=0.3')
+  .to(hlChars, {
+    autoAlpha: 1, y: 0, skewY: 0,
+    duration: 0.72, stagger: 0.022, ease: 'power4.out',
+  }, '-=0.25')
+  .to('.sub',       { autoAlpha: 1, y: 0, duration: 0.7 }, '-=0.5')
+  .to('.hero-meta', { autoAlpha: 1, y: 0, duration: 0.55 }, '-=0.4')
+  .to('.hero-right .card', {
+    autoAlpha: 1, y: 0, duration: 0.8,
+    stagger: 0.12, ease: 'power3.out',
+  }, '-=0.65');
+
+// ── SECTION REVEALS (ScrollTrigger) ─────────────────────────────────────────
+
+function reveal(selector, extra) {
+  gsap.utils.toArray(selector).forEach(el => {
+    gsap.from(el, Object.assign({
+      autoAlpha: 0, y: 42, duration: 0.85, ease: 'power3.out',
+      scrollTrigger: { trigger: el, start: 'top 88%', toggleActions: 'play none none none' },
+    }, extra || {}));
+  });
+}
+
+reveal('.works-head > div');
+reveal('.works-head .meta',           { delay: 0.1 });
+reveal('.why-head > div:first-child');
+reveal('.why-head .pitch',            { delay: 0.12 });
+reveal('.contact-inner > div:first-child', { x: -44, y: 0 });
+reveal('.wsp-card',                   { x: 44, y: 0 });
+reveal('.alt-contacts',               { delay: 0.2 });
+reveal('.foot',                       { y: 22 });
+
+// ── TRUST COUNT-UP ───────────────────────────────────────────────────────────
+
+// Stagger de entrada de las celdas
+gsap.from('.trust .t', {
+  autoAlpha: 0, y: 32, duration: 0.75, stagger: 0.1, ease: 'power3.out',
+  scrollTrigger: { trigger: '.trust', start: 'top 86%' },
+});
+
+// Animación numérica
+document.querySelectorAll('.trust .t .n').forEach(el => {
+  const raw      = el.textContent.trim();          // "18" | "+340" | "6 meses" | "$0"
+  const numMatch = raw.match(/\d+/);
+  if (!numMatch) return;
+  const num    = parseInt(numMatch[0], 10);
+  if (!num) return;                                // $0 → sólo fade, sin count-up
+
+  const prefix = /^[+$]/.test(raw) ? raw[0] : '';
+  const suffix = raw.replace(/^[+$]?\d+/, '').trim();
+
+  const obj = { val: 0 };
+  gsap.to(obj, {
+    val: num, duration: 2.2, ease: 'power2.out',
+    onUpdate() {
+      el.textContent = prefix + Math.round(obj.val) + (suffix ? ' ' + suffix : '');
+    },
+    scrollTrigger: {
+      trigger: '.trust',
+      start: 'top 86%',
+      toggleActions: 'play none none reset',
+    },
+  });
+});
+
+// ── SERVICES STAGGER ────────────────────────────────────────────────────────
+
+gsap.from('.svc', {
+  autoAlpha: 0, y: 60, duration: 0.9, stagger: 0.18, ease: 'power3.out',
+  scrollTrigger: { trigger: '.services', start: 'top 85%' },
+});
+
+gsap.utils.toArray('.svc ul li').forEach(li => {
+  gsap.from(li, {
+    autoAlpha: 0, x: -18, duration: 0.5, ease: 'power2.out',
+    scrollTrigger: { trigger: li, start: 'top 93%', toggleActions: 'play none none none' },
+  });
+});
+
+// ── OPCIÓN C — DrawSVG: línea ondulada bajo el headline ──────────────────────
+// Se dibuja de izquierda a derecha después de que el h1 termina de entrar
+gsap.from('#hero-line', {
+  drawSVG: 0,
+  duration: 1.6,
+  ease: 'power2.inOut',
+  delay: 1.5,
+});
+
+// ── OPCIÓN C — MorphSVG: forma ambiental en el hero ──────────────────────────
+// Cuatro blobs orgánicos que morphean lentamente en el fondo
+const ambientBlobs = [
+  'M100,30 C130,30 155,55 155,85 C155,115 130,145 100,145 C70,145 45,115 45,85 C45,55 70,30 100,30 Z',
+  'M110,25 C145,28 165,60 162,94 C159,128 132,156 100,153 C68,150 40,125 36,92 C32,59 55,27 83,24 C92,23 101,22 110,25 Z',
+  'M94,27 C128,20 160,46 166,80 C172,114 156,150 126,160 C96,170 60,154 44,126 C28,98 36,56 60,36 C72,26 80,34 94,27 Z',
+  'M107,30 C140,36 164,64 160,98 C156,132 134,160 104,162 C74,164 46,142 36,114 C26,86 38,52 60,36 C76,24 74,24 107,30 Z',
+];
+
+let blobIdx = 0;
+function morphBlob() {
+  blobIdx = (blobIdx + 1) % ambientBlobs.length;
+  gsap.to('#ambient-path', {
+    morphSVG: ambientBlobs[blobIdx],
+    duration: 3.5,
+    ease: 'power1.inOut',
+    onComplete: () => gsap.delayedCall(0.6, morphBlob),
+  });
+}
+
+// Rotación muy lenta — da sensación de vida sin distraer
+gsap.to('.hero-ambient svg', {
+  rotation: 360,
+  duration: 40,
+  repeat: -1,
+  ease: 'none',
+  transformOrigin: '50% 50%',
+});
+
+// Inicia el ciclo de morph con pequeño delay
+gsap.delayedCall(0.8, morphBlob);
+
+// ── OPCIÓN C — SVG de Oficio: chispa → madera → rayo al scroll ──────────────
+const craftShapes = {
+  soldadura:   'M100,10 L107,72 L150,28 L124,88 L180,84 L138,112 L164,158 L108,136 L100,192 L92,136 L36,158 L62,112 L20,84 L76,88 L50,28 L93,72 Z',
+  carpinteria: 'M100,14 C130,14 160,31 174,58 C188,85 188,115 174,142 C158,169 128,186 100,186 C72,186 42,169 26,142 C12,115 12,85 26,58 C40,31 70,14 100,14 Z',
+  electricidad:'M118,10 L70,102 L100,102 L76,192 L150,80 L116,80 Z',
+};
+
+const craftColors = {
+  soldadura:    '#D4823A',
+  carpinteria:  '#6B4423',
+  electricidad: '#1F4D4A',
+};
+
+const craftTip = document.getElementById('craft-tip');
+
+// Rotación lenta del SVG (da vida sin distraer)
+gsap.to('#craft-svg', {
+  rotation: 360,
+  duration: 18,
+  repeat: -1,
+  ease: 'none',
+  transformOrigin: '50% 50%',
+});
+
+// Timeline de morph: soldadura → carpintería → electricidad
+// Scrubbed al scroll del usuario por la sección de servicios
+const craftTL = gsap.timeline({ paused: true });
+
+craftTL
+  .to('#craft-morph-path', {
+    morphSVG: craftShapes.carpinteria,
+    fill: craftColors.carpinteria,
+    duration: 1,
+    ease: 'power2.inOut',
+    onStart:    () => { craftTip.textContent = 'Carpintería'; },
+    onReverseComplete: () => { craftTip.textContent = 'Soldadura'; },
+  })
+  .to('#craft-morph-path', {
+    morphSVG: craftShapes.electricidad,
+    fill: craftColors.electricidad,
+    duration: 1,
+    ease: 'power2.inOut',
+    onStart:    () => { craftTip.textContent = 'Electricidad'; },
+    onReverseComplete: () => { craftTip.textContent = 'Carpintería'; },
+  });
+
+ScrollTrigger.create({
+  trigger: '.craft-svg-wrap',
+  start: 'top 75%',
+  end:   '+=600',
+  scrub: 1.8,
+  animation: craftTL,
+});
+
+// ── MAPA DE COBERTURA ────────────────────────────────────────────────────────
+const comunaInfo = {
+  'quilicura':           { name: 'Quilicura',           status: 'avail' },
+  'huechuraba':          { name: 'Huechuraba',          status: 'avail' },
+  'conchali':            { name: 'Conchalí',       status: 'avail' },
+  'recoleta':            { name: 'Recoleta',            status: 'avail' },
+  'renca':               { name: 'Renca',               status: 'avail' },
+  'santiago':            { name: 'Santiago Centro',     status: 'avail' },
+  'independencia':       { name: 'Independencia',       status: 'cons'  },
+  'quinta-normal':       { name: 'Quinta Normal',       status: 'cons'  },
+  'lo-prado':            { name: 'Lo Prado',            status: 'cons'  },
+  'cerro-navia':         { name: 'Cerro Navia',         status: 'cons'  },
+  'pudahuel':            { name: 'Pudahuel',            status: 'cons'  },
+  'providencia':         { name: 'Providencia',         status: 'cons'  },
+  'nunoa':               { name: 'Ñuñoa',    status: 'cons'  },
+  'las-condes':          { name: 'Las Condes',          status: 'cons'  },
+  'vitacura':            { name: 'Vitacura',            status: 'cons'  },
+  'lo-barnechea':        { name: 'Lo Barnechea',        status: 'cons'  },
+  'la-reina':            { name: 'La Reina',            status: 'cons'  },
+  'macul':               { name: 'Macúl',         status: 'cons'  },
+  'penalolen':           { name: 'Peñalólen', status: 'cons' },
+  'estacion-central':    { name: 'Estación Central', status: 'cons' },
+  'san-miguel':          { name: 'San Miguel',          status: 'cons'  },
+  'pedro-aguirre-cerda': { name: 'Pedro Aguirre Cerda', status: 'cons' },
+  'san-joaquin':         { name: 'San Joaquín',   status: 'cons'  },
+  'cerrillos':           { name: 'Cerrillos',           status: 'cons'  },
+  'lo-espejo':           { name: 'Lo Espejo',           status: 'cons'  },
+  'la-cisterna':         { name: 'La Cisterna',         status: 'cons'  },
+  'la-granja':           { name: 'La Granja',           status: 'cons'  },
+  'san-ramon':           { name: 'San Ramón',     status: 'cons'  },
+  'maipu':               { name: 'Maípu',         status: 'cons'  },
+  'el-bosque':           { name: 'El Bosque',           status: 'cons'  },
+  'la-florida':          { name: 'La Florida',          status: 'cons'  },
+  'la-pintana':          { name: 'La Pintana',          status: 'cons'  },
+};
+
+const mapWrap   = document.querySelector('.coverage-map-wrap');
+const tooltip   = document.getElementById('mapTooltip');
+const ttName    = tooltip.querySelector('.tt-name');
+const ttStatus  = tooltip.querySelector('.tt-status');
+
+document.querySelectorAll('.comunas path').forEach(el => {
+  const info = comunaInfo[el.dataset.id] || { name: el.dataset.id, status: 'cons' };
+
+  el.addEventListener('mouseenter', () => {
+    ttName.textContent   = info.name;
+    ttStatus.textContent = info.status === 'avail' ? '✓ Atención directa' : 'Consultar disponibilidad';
+    ttStatus.className   = 'tt-status ' + info.status;
+    tooltip.classList.add('visible');
+    gsap.to(el, { scale: 1.05, duration: 0.22, transformOrigin: 'center center', ease: 'power2.out', overwrite: true });
+  });
+
+  el.addEventListener('mousemove', e => {
+    const r = mapWrap.getBoundingClientRect();
+    tooltip.style.left = (e.clientX - r.left + 14) + 'px';
+    tooltip.style.top  = (e.clientY - r.top  - 48) + 'px';
+  });
+
+  el.addEventListener('mouseleave', () => {
+    tooltip.classList.remove('visible');
+    gsap.to(el, { scale: 1, duration: 0.22, transformOrigin: 'center center', ease: 'power2.out', overwrite: true });
+  });
+});
+
+// Entrada staggered de las comunas al hacer scroll
+gsap.from('.comunas path', {
+  opacity: 0, scale: 0.82,
+  duration: 0.5, stagger: { amount: 0.9, from: 'center' },
+  ease: 'power3.out',
+  transformOrigin: 'center center',
+  scrollTrigger: { trigger: '#santiago-map', start: 'top 80%' },
+});
+
+// Pulso suave continuo en comunas disponibles (después del entrance)
+gsap.utils.toArray('.c-avail').forEach((el, i) => {
+  gsap.to(el, {
+    fillOpacity: 0.62, duration: 1.8 + i * 0.2,
+    repeat: -1, yoyo: true, ease: 'sine.inOut',
+    delay: i * 0.3,
+  });
+});
+</script>
+
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+(function(){
+  // Heart counter
+  const heart = document.getElementById('heart');
+  const count = document.getElementById('heartCount');
+  let liked = false;
+  heart.addEventListener('click', () => {
+    liked = !liked;
+    heart.classList.toggle('liked', liked);
+    heart.setAttribute('aria-pressed', String(liked));
+    count.textContent = liked ? '129' : '128';
+  });
+
+  // Strip expansion logic (desktop only — flex-grow driven)
+  const strip = document.getElementById('strip');
+  const cards = Array.from(strip.querySelectorAll('.card'));
+  const mq = window.matchMedia('(max-width: 980px)');
+
+  function applyGrow(activeIndex){
+    cards.forEach((c, i) => {
+      if (mq.matches) {
+        c.style.removeProperty('--grow');
+        return;
+      }
+      if (i === activeIndex) c.style.setProperty('--grow','1.6');
+      else c.style.setProperty('--grow','0.7');
+      c.classList.toggle('is-active', i === activeIndex);
+    });
+  }
+
+  // Default: middle card (Carpintería) active
+  const defaultIndex = cards.findIndex(c => c.classList.contains('default-active'));
+  applyGrow(defaultIndex);
+
+  cards.forEach((card, i) => {
+    card.addEventListener('mouseenter', () => applyGrow(i));
+    card.addEventListener('focus', () => applyGrow(i));
+  });
+
+  strip.addEventListener('mouseleave', () => applyGrow(defaultIndex));
+
+  // Click on card -> bring to active (also useful for touch fallback if not snap)
+  cards.forEach((card, i) => {
+    card.addEventListener('click', (e) => {
+      // don't override ver-mentor button clicks
+      if (e.target.closest('.ver-mentor')) return;
+      applyGrow(i);
+    });
+  });
+
+  // Reset on viewport breakpoint flip
+  mq.addEventListener('change', () => applyGrow(defaultIndex));
+})();
+</script>
+</body>
+</html>

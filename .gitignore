@@ -1,0 +1,4 @@
+node_modules/
+gen-map-debug.txt
+skills-lock.json
+.agents/
